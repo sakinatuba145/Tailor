@@ -2,8 +2,7 @@
 class Tailor:
 
     # Constructor: initializes the attributes when an object is created
-    def init(self, name, age, machines, orders):
-
+    def __init__(self, name, age, machines, orders):
         # Instance attributes (each object has its own values)
         self.name = name
         self.age = age
